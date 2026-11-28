@@ -1,4 +1,117 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>3D Chess — Shared Shapes V20</title><style>
+<!doctype html>
+<!--
+3D Chess Noncommercial Sharing License 1.0
+
+Copyright (c) 2026 umutcaglar
+Project: https://github.com/umutcaglar/3d-chess
+
+1. Scope
+
+"Licensor" means the owner of the umutcaglar/3d-chess project who
+offers this license. "Covered Work" means the copyrightable code,
+documentation, and artwork in this project that the Licensor owns or
+has authority to license under these terms. It includes those materials
+when incorporated into a copy or modified version of the game.
+
+This license grants only rights that the Licensor holds. Third-party
+materials and other exclusions are addressed in section 5.
+
+2. Permission for free, noncommercial use and sharing
+
+Subject to these terms, the Licensor grants you a worldwide,
+nonexclusive, royalty-free copyright license to use, play, copy, study,
+modify, and distribute the Covered Work and modified versions for
+noncommercial purposes, without charging recipients or monetizing
+the game.
+
+You may share original or modified copies for free, including by
+providing free downloads or hosting a freely accessible, unmonetized
+version. This permission applies to individuals and organizations
+under the same conditions.
+
+3. No sale or monetization
+
+Without separate written permission from the Licensor, you must not
+use the Covered Work, or any version containing or derived from it, to:
+
+(a) sell copies, charge for downloads, or charge license fees;
+(b) charge for access, subscriptions, in-game purchases, or features;
+(c) generate advertising, sponsorship, affiliate, or platform revenue
+    directly tied to the game or its distribution;
+(d) solicit or accept donations, tips, or crowdfunding specifically
+    in exchange for, in connection with, or to support your provision
+    or development of the game or a modified version; or
+(e) include the game or its code as part of a paid product or service,
+    or otherwise commercially exploit it.
+
+These restrictions apply even if revenue only covers costs or no
+profit is made. Calling a payment optional does not remove the
+restriction when it is tied to the game or a modified version.
+
+Paying an ordinary provider for Internet access, storage, or general
+hosting does not, by itself, make otherwise free and unmonetized
+sharing prohibited. This exception does not permit charging people
+for the game or for access to a hosted version of it.
+
+4. Conditions when sharing
+
+Every copy or modified version that you distribute must:
+
+(a) include this complete license and retain applicable copyright,
+    attribution, and third-party license notices;
+(b) credit the original project as "3D Chess by umutcaglar" and retain
+    the project URL stated above;
+(c) clearly identify your changes, if any, and identify the version
+    as modified, without implying the Licensor's endorsement; and
+(d) preserve recipients' permission to use, modify, and share the
+    Covered Work and your modifications under these same terms.
+
+You must not offer the Covered Work or modifications of it under
+terms that authorize monetization prohibited by section 3, or impose
+additional restrictions that prevent the permissions in section 2.
+You retain any copyright you hold in your own contributions.
+
+For a standalone HTML copy, this license and the required notices
+must remain included in the HTML or in accompanying files supplied
+with that copy.
+
+5. Third-party materials and limits
+
+Separately licensed third-party materials remain under their own
+licenses. This license does not replace or narrow those licenses.
+In particular, retain the Noto Sans Symbols 2 attribution and
+SIL Open Font License 1.1 notice included in index.html.
+
+This license does not claim ownership of game ideas, rules, methods
+of play, public-domain materials, or material in which the Licensor
+holds no applicable rights. It does not restrict an independently
+created implementation merely because it uses similar ideas or rules.
+
+Nothing here restricts fair use, fair dealing, or other rights and
+exceptions that applicable law provides without permission. No patent
+or trademark rights are granted, except permission to use the
+project's name as necessary for the attribution required above.
+
+6. Compliance and separate permission
+
+The permissions in this license apply only while you comply with its
+conditions. They terminate automatically upon a breach. You must then
+stop activities that require those permissions unless the Licensor
+reinstates them in writing. Compliant recipients of copies you
+previously distributed retain their own permissions under this license.
+
+The Licensor may separately authorize uses that this license does not
+permit. All rights not expressly granted are reserved.
+
+7. Disclaimer
+
+TO THE EXTENT PERMITTED BY APPLICABLE LAW, THE COVERED WORK IS PROVIDED
+"AS IS", WITHOUT WARRANTIES OF ANY KIND, INCLUDING MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, TITLE, AND NON-INFRINGEMENT. THE
+LICENSOR IS NOT LIABLE FOR CLAIMS, DAMAGES, OR OTHER LIABILITY ARISING
+FROM THE COVERED WORK OR ITS USE.
+-->
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>3D Chess — Shared Shapes V20</title><style>
 :root{color-scheme:dark;--bg:#08111f;--panel:#111e30;--border:#294059;--text:#e6f2ff;--muted:#a4b8d0;--accent:#79d6ff}
 *{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top,#1d3451,#08111f 66%);font:14px/1.5 -apple-system,BlinkMacSystemFont,system-ui,sans-serif;color:var(--text)}button,select,input{font:inherit}button,select,input[type=text]{background:#192c44;color:var(--text);border:1px solid var(--border);padding:9px 11px;border-radius:9px}button{cursor:pointer}button:hover:not(:disabled){border-color:#8cdfff}button:disabled{opacity:.45;cursor:default}.primary{background:#1678ac;font-weight:700;border-color:#3ea5d1}header{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;padding:15px 22px;border-bottom:1px solid var(--border)}h1{font-size:23px;margin:0}h2{font-size:15px;margin:0 0 12px}h3{font-size:12px;margin:12px 0 8px;color:var(--muted);text-transform:uppercase;letter-spacing:.7px}.sub{font-size:12px;color:var(--muted)}.row{display:flex;gap:7px;align-items:center;flex-wrap:wrap}.layout{max-width:1700px;margin:auto;display:grid;grid-template-columns:240px minmax(470px,1fr) 260px;gap:15px;padding:16px}.panel{background:#102036ea;border:1px solid var(--border);border-radius:14px;padding:16px;margin-bottom:14px;min-width:0}.field{margin-bottom:12px}.field label{display:block;color:var(--muted);font-size:12px;margin-bottom:5px}.field select,.field input{width:100%}.status{padding:12px;background:#174037;border:1px solid #326858;border-radius:10px;font-weight:bold;margin:10px 0}.controls{display:grid;grid-template-columns:1fr 1fr;gap:7px}.wide{grid-column:1/-1}.scene{height:min(72vh,720px);min-height:460px;width:100%;display:block;background:#0c1a30;border-radius:12px;touch-action:none;cursor:grab;border:1px solid #47637c}.scene:active{cursor:grabbing}.tools{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:12px}.tools label{font-size:11px;color:var(--muted);display:block}.tools input,.tools select{width:100%}.note{font-size:12px;color:var(--muted);margin-top:9px}.key{color:#8fdfff}.inspector{font-size:12px;line-height:1.8;color:var(--muted)}.inspector strong{font-size:18px;color:white}.history{display:flex;gap:5px;flex-wrap:wrap;max-height:250px;overflow:auto}.history button{font-size:11px;padding:6px}.history button.active{border-color:var(--accent);background:#286282}.mini{display:grid;grid-template-columns:repeat(8,1fr);gap:4px}.mini button{font-size:10px;padding:8px 1px}.mini button.active{border-color:var(--accent);background:#246083}.slices-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:13px;margin-top:14px}.slice-card{min-width:0;border:1px solid #48647d;border-radius:10px;padding:7px;background:#0c1b2e}.slice-card.active{border-color:#83dfff;box-shadow:0 0 0 1px #83dfff44}.slice-heading{display:flex;justify-content:space-between;align-items:center;font-size:12px;font-weight:700;margin:0 2px 6px;color:#bcd9f0}.slice-heading .occupancy{font-weight:400;color:#8ba8bd;font-size:10px}.slice{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));width:100%;margin:0;border:1px solid #6687a5}.slices-grid .sq{min-width:0;font-size:clamp(13px,1.5vw,23px);line-height:1;touch-action:manipulation}.slices-grid .sq.legal{box-shadow:inset 0 0 0 3px #40b76a}.slices-grid .sq.capture{box-shadow:inset 0 0 0 3px #f39c69}.sq{aspect-ratio:1;padding:0;border:0;border-radius:0;display:grid;place-items:center;font-size:clamp(19px,3vw,32px);background:#c4d7e8;color:#0b1626}.sq.dark{background:#5e7c9c}.slice .sq .white{color:#fff!important;-webkit-text-fill-color:#fff;text-shadow:0 0 1px #0e2333,0 1px 2px #12293b,0 0 3px #17374c;font-family:"Apple Symbols","DejaVu Sans","Segoe UI Symbol",serif}.sq.sel{background:#ffdc87}.sq.legal{box-shadow:inset 0 0 0 5px #40b76a}.sq.capture{box-shadow:inset 0 0 0 5px #f39c69}.white{color:#fff;text-shadow:0 2px 3px #001,0 0 2px #000}.black{color:#161424;text-shadow:0 0 2px #fff,0 1px 1px #fff}.hidden{display:none!important}.muted{color:var(--muted)}.toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);padding:10px 16px;border-radius:9px;background:#1c5774;color:white;display:none;z-index:10}.modal{position:fixed;inset:0;display:grid;place-items:center;background:#020914bd;z-index:12}.modal article{background:#162b42;border:1px solid #527997;padding:22px;border-radius:15px;max-width:400px;width:90%}.modal h2{margin-bottom:8px}.marginTop{margin-top:12px}@media(max-width:1050px){.slices-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:1200px){.layout{grid-template-columns:220px minmax(450px,1fr)}.right{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:12px}}@media(max-width:760px){.layout{grid-template-columns:1fr;padding:9px}.center{grid-row:1}.right{grid-column:auto;display:block}.scene{min-height:380px;height:55vh}.tools{grid-template-columns:1fr 1fr}}@media(max-width:440px){.slices-grid{gap:7px}.slice-card{padding:4px}.slices-grid .sq{font-size:clamp(11px,3vw,17px)}}
 /* Phone-first slice readability: use the full width in the 8 Slices tab, enlarge piece glyphs,

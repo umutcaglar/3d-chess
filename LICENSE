@@ -1,0 +1,110 @@
+3D Chess Noncommercial Sharing License 1.0
+
+Copyright (c) 2026 umutcaglar
+Project: https://github.com/umutcaglar/3d-chess
+
+1. Scope
+
+"Licensor" means the owner of the umutcaglar/3d-chess project who
+offers this license. "Covered Work" means the copyrightable code,
+documentation, and artwork in this project that the Licensor owns or
+has authority to license under these terms. It includes those materials
+when incorporated into a copy or modified version of the game.
+
+This license grants only rights that the Licensor holds. Third-party
+materials and other exclusions are addressed in section 5.
+
+2. Permission for free, noncommercial use and sharing
+
+Subject to these terms, the Licensor grants you a worldwide,
+nonexclusive, royalty-free copyright license to use, play, copy, study,
+modify, and distribute the Covered Work and modified versions for
+noncommercial purposes, without charging recipients or monetizing
+the game.
+
+You may share original or modified copies for free, including by
+providing free downloads or hosting a freely accessible, unmonetized
+version. This permission applies to individuals and organizations
+under the same conditions.
+
+3. No sale or monetization
+
+Without separate written permission from the Licensor, you must not
+use the Covered Work, or any version containing or derived from it, to:
+
+(a) sell copies, charge for downloads, or charge license fees;
+(b) charge for access, subscriptions, in-game purchases, or features;
+(c) generate advertising, sponsorship, affiliate, or platform revenue
+    directly tied to the game or its distribution;
+(d) solicit or accept donations, tips, or crowdfunding specifically
+    in exchange for, in connection with, or to support your provision
+    or development of the game or a modified version; or
+(e) include the game or its code as part of a paid product or service,
+    or otherwise commercially exploit it.
+
+These restrictions apply even if revenue only covers costs or no
+profit is made. Calling a payment optional does not remove the
+restriction when it is tied to the game or a modified version.
+
+Paying an ordinary provider for Internet access, storage, or general
+hosting does not, by itself, make otherwise free and unmonetized
+sharing prohibited. This exception does not permit charging people
+for the game or for access to a hosted version of it.
+
+4. Conditions when sharing
+
+Every copy or modified version that you distribute must:
+
+(a) include this complete license and retain applicable copyright,
+    attribution, and third-party license notices;
+(b) credit the original project as "3D Chess by umutcaglar" and retain
+    the project URL stated above;
+(c) clearly identify your changes, if any, and identify the version
+    as modified, without implying the Licensor's endorsement; and
+(d) preserve recipients' permission to use, modify, and share the
+    Covered Work and your modifications under these same terms.
+
+You must not offer the Covered Work or modifications of it under
+terms that authorize monetization prohibited by section 3, or impose
+additional restrictions that prevent the permissions in section 2.
+You retain any copyright you hold in your own contributions.
+
+For a standalone HTML copy, this license and the required notices
+must remain included in the HTML or in accompanying files supplied
+with that copy.
+
+5. Third-party materials and limits
+
+Separately licensed third-party materials remain under their own
+licenses. This license does not replace or narrow those licenses.
+In particular, retain the Noto Sans Symbols 2 attribution and
+SIL Open Font License 1.1 notice included in index.html.
+
+This license does not claim ownership of game ideas, rules, methods
+of play, public-domain materials, or material in which the Licensor
+holds no applicable rights. It does not restrict an independently
+created implementation merely because it uses similar ideas or rules.
+
+Nothing here restricts fair use, fair dealing, or other rights and
+exceptions that applicable law provides without permission. No patent
+or trademark rights are granted, except permission to use the
+project's name as necessary for the attribution required above.
+
+6. Compliance and separate permission
+
+The permissions in this license apply only while you comply with its
+conditions. They terminate automatically upon a breach. You must then
+stop activities that require those permissions unless the Licensor
+reinstates them in writing. Compliant recipients of copies you
+previously distributed retain their own permissions under this license.
+
+The Licensor may separately authorize uses that this license does not
+permit. All rights not expressly granted are reserved.
+
+7. Disclaimer
+
+TO THE EXTENT PERMITTED BY APPLICABLE LAW, THE COVERED WORK IS PROVIDED
+"AS IS", WITHOUT WARRANTIES OF ANY KIND, INCLUDING MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, TITLE, AND NON-INFRINGEMENT. THE
+LICENSOR IS NOT LIABLE FOR CLAIMS, DAMAGES, OR OTHER LIABILITY ARISING
+FROM THE COVERED WORK OR ITS USE.
